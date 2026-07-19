@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project split datasets
+dataset/
+
+# Trained model weights (except structure files if any)
+models/weights/best_model.pt
+models/weights/last_model.pt
+models/labels.txt
+
+# Outputs and logs
+output/
+
+# IDE files
+.vscode/
+.idea/
