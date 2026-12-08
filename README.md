@@ -2,6 +2,9 @@
 
 A Python-based AI application that runs human pedestrian detection and classifies human actions (normal vs. vulnerable, such as using a laptop, texting, sleeping, eating, drinking, fighting, running, and sitting) using PyTorch, OpenCV, and Streamlit.
 
+
+An AI-powered Human Vulnerable Action Detection System built using Python, PyTorch, OpenCV, and Streamlit. It detects pedestrians and classifies human activities such as texting, sleeping, eating, drinking, fighting, running, and sitting. The system supports real-time webcam monitoring, image and video analysis, and an interactive dashboard for model training and performance evaluation. Designed to support intelligent surveillance and enhance public safety through computer vision.
+
 ## 🚀 Features
 
 - **Multi-Class Action Classifier**: Uses a PyTorch deep classification network with a pre-trained backbone (`MobileNetV3` or `ResNet18`) trained on human actions.
